@@ -9,6 +9,6 @@ The analysis is written in SQL (DuckDB) and split into three files in the `sql/`
 ## Data and dashboard
 
 - Data: [Google Merchandise Sales Data](https://observablehq.com/@observablehq/google-merchandise-sales-data)
-- Dashboard: [Tableau Public](https://public.tableau.com/app/profile/mragils/viz/GoogleMerchandiseStoreSalesDropandRetentionAnalysis/Dashboard#1)
+- Dashboard: [Tableau Public](https://public.tableau.com/app/profile/mragils/viz/GoogleMerchandiseStoreSalesDropandRetentionAnalysis/Dashboard)
 
 ![Dashboard](dashboard/dashboard.png)
